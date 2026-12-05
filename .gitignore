@@ -1,0 +1,61 @@
+# Virtual Environment
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment Variables & Secrets
+.env
+*.env
+env.json
+flutter_app/env.json
+key.properties
+*.key.properties
+flutter_app/android/key.properties
+
+# Android Keystores
+*.jks
+*.keystore
+
+# AI Models
+*.keras
+*.h5
+*.pkl
+*.pt
+*.pth
+*.onnx
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Flutter
+flutter_app/build/
+flutter_app/.dart_tool/
+flutter_app/.packages
+
+# Logs
+*.log
+
+# Processed Data
+ai_model/data/processed/
+
+# Saved Models
+ai_model/saved_models/
+
+# OS Files
+Thumbs.db
+.DS_Store
+
+# Dataset
+dataset/raw/
+dataset/processed/
+
+PROJECT_AUDIT.md
+.venv/
+venv/
+__pycache__/
