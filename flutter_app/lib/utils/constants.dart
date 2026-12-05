@@ -9,8 +9,8 @@ class AppConstants {
   static const String telemetryApiKey =
       String.fromEnvironment('TELEMETRY_API_KEY');
   static const String _rawApiBaseUrl = String.fromEnvironment(
-    'API_BASE_URL',
-    defaultValue: kDebugMode ? 'http://10.0.2.2:8000' : '',
+    'API_BASE_URL', // keep whatever key name is already on line 12
+    defaultValue: 'https://neteyeai-backend.onrender.com',
   );
 
   static String get apiBaseUrl {

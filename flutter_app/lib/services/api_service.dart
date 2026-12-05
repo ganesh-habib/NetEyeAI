@@ -40,7 +40,7 @@ class ApiService {
               'target_bearing': targetBearing,
             }),
           )
-          .timeout(const Duration(seconds: 10));
+          .timeout(const Duration(seconds: 60));
 
       if (response.statusCode == 200) {
         return PredictionResponse.fromJson(jsonDecode(response.body));
@@ -57,7 +57,7 @@ class ApiService {
   Future<bool> checkHealth() async {
     final url = Uri.parse('$baseUrl/health');
     try {
-      final response = await http.get(url).timeout(const Duration(seconds: 5));
+      final response = await http.get(url).timeout(const Duration(seconds: 60));
       return response.statusCode == 200;
     } catch (_) {
       return false;
